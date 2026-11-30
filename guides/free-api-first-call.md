@@ -14,6 +14,8 @@
 
 **用量算例。** 若每次调用合计 1,500 Token，且输入输出都从同一额度扣除，50 万 Token 向下取整约能覆盖 333 次，100 万 Token 约能覆盖 666 次。这是理论计算，账户限流、到期和提前停止会影响实际可发请求数。
 
+要换成自己的额度和用量，可用[仓库里的用量计算器](../README.md#免费大模型-api-用量计算器)复算。
+
 完整说明见 [AI-1号站国内免费 API 首调指南](https://aibotone.com/compute/free-api/china-starter/)。
 
 相关原始规则可查 [阿里云百炼新人免费额度](https://help.aliyun.com/zh/model-studio/new-free-quota)、[火山方舟开通管理](https://docs.volcengine.com/docs/ark/activation-management)和 [硅基流动定价表](https://www.siliconflow.cn/pricing)。
